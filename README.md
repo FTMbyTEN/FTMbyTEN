@@ -1,7 +1,5 @@
-# Hi, I'm Sheriff 👋
-
-🤖 n8n Automation Engineer based in Lagos, Nigeria
-⚡ I build AI-powered workflows for E-commerce & Finance
+🤖 Automation/Software Engineer 
+⚡ I build AI-powered workflows for E-commerce & Finance 
 🛠️ Tools: n8n · Google Gemini · Airtable · Slack · Tally
 
 ## 🔧 Projects
